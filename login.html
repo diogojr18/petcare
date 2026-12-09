@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102f38">
+  <meta name="description" content="Inicie sessão na sua conta PetCare.">
+  <title>Iniciar sessão — PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/register.css">
+</head>
+<body class="register-page">
+  <header class="register-header">
+    <a class="register-brand" href="index.html" aria-label="Pet Care, página inicial">
+      <img class="app-logo" src="assets/images/petcare-logo.webp" alt="Pet Care">
+    </a>
+    <a class="register-back" href="index.html">Voltar ao PetCare</a>
+  </header>
+
+  <main class="register-layout">
+    <section class="register-intro">
+      <p class="eyebrow">A SUA CONTA PETCARE</p>
+      <h1>Bem-vindo de volta.</h1>
+      <p>Inicie sessão para acompanhar a saúde e os cuidados dos seus animais.</p>
+      <div class="register-benefits">
+        <span><i>✓</i> Fichas dos seus animais</span>
+        <span><i>✓</i> Vacinas e documentos</span>
+        <span><i>✓</i> Agenda e alertas</span>
+      </div>
+      <div class="register-paw" aria-hidden="true">✦</div>
+    </section>
+
+    <section class="register-card" aria-labelledby="loginTitle">
+      <div class="register-card-heading">
+        <p class="eyebrow">ACESSO À CONTA</p>
+        <h2 id="loginTitle">Iniciar sessão</h2>
+        <p>Introduza os dados associados à sua conta.</p>
+      </div>
+
+      <form id="loginForm" novalidate>
+        <label class="register-field">
+          Email
+          <input name="email" type="email" autocomplete="email" maxlength="191" required placeholder="nome@email.pt">
+        </label>
+        <label class="register-field">
+          Palavra-passe
+          <input name="password" type="password" autocomplete="current-password" required placeholder="A sua palavra-passe">
+        </label>
+
+        <p class="register-message" id="loginMessage" role="status" aria-live="polite"></p>
+        <button class="primary-button register-submit" type="submit">Iniciar sessão</button>
+      </form>
+
+      <p class="register-footer">Ainda não tem conta? <a href="register.html">Criar conta</a></p>
+    </section>
+  </main>
+  <script src="assets/js/login.js"></script>
+</body>
+</html>

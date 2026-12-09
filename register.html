@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102f38">
+  <meta name="description" content="Crie a sua conta de tutor PetCare.">
+  <title>Criar conta — PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/register.css">
+</head>
+<body class="register-page">
+  <header class="register-header">
+    <a class="register-brand" href="index.html" aria-label="Pet Care, página inicial">
+      <img class="app-logo" src="assets/images/petcare-logo.webp" alt="Pet Care">
+    </a>
+    <a class="register-back" href="index.html">Voltar ao PetCare</a>
+  </header>
+
+  <main class="register-layout">
+    <section class="register-intro">
+      <p class="eyebrow">A SUA CONTA PETCARE</p>
+      <h1>Mais cuidado, num só lugar.</h1>
+      <p>Crie a sua conta para organizar a identificação e acompanhar a saúde dos seus animais.</p>
+      <div class="register-benefits">
+        <span><i>✓</i> Fichas dos seus animais</span>
+        <span><i>✓</i> Vacinas e documentos</span>
+        <span><i>✓</i> Agenda e alertas</span>
+      </div>
+      <div class="register-paw" aria-hidden="true">✦</div>
+    </section>
+
+    <section class="register-card" aria-labelledby="registerTitle">
+      <div class="register-card-heading">
+        <p class="eyebrow">REGISTO DE TUTOR</p>
+        <h2 id="registerTitle">Criar conta</h2>
+        <p>Preencha os seus dados para começar.</p>
+      </div>
+
+      <form id="registerForm" novalidate>
+        <label class="register-field">
+          Nome completo
+          <input name="name" type="text" autocomplete="name" maxlength="150" required placeholder="O seu nome">
+        </label>
+        <label class="register-field">
+          Email
+          <input name="email" type="email" autocomplete="email" maxlength="191" required placeholder="nome@email.pt">
+        </label>
+
+        <div class="register-fields-row">
+          <label class="register-field">
+            Telemóvel <span>(opcional)</span>
+            <input name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="+351 912 345 678">
+          </label>
+          <label class="register-field">
+            NIF <span>(opcional)</span>
+            <input name="nif" type="text" inputmode="numeric" autocomplete="off" maxlength="9" pattern="[0-9]{9}" placeholder="9 dígitos">
+          </label>
+        </div>
+
+        <label class="register-field">
+          Morada <span>(opcional)</span>
+          <input name="address" type="text" autocomplete="street-address" placeholder="A sua morada">
+        </label>
+
+        <div class="register-fields-row">
+          <label class="register-field">
+            Palavra-passe
+            <input name="password" type="password" autocomplete="new-password" minlength="8" required placeholder="Mínimo 8 caracteres">
+          </label>
+          <label class="register-field">
+            Confirmar palavra-passe
+            <input name="confirmPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="Repita a palavra-passe">
+          </label>
+        </div>
+
+        <p class="register-notice">Os dados são utilizados para criar e gerir a sua conta PetCare. A palavra-passe é guardada de forma segura.</p>
+        <p class="register-message" id="registerMessage" role="status" aria-live="polite"></p>
+        <button class="primary-button register-submit" type="submit">Criar conta</button>
+      </form>
+
+      <p class="register-footer">Já tem conta? <a href="login.html">Iniciar sessão</a></p>
+    </section>
+  </main>
+  <script src="assets/js/register.js"></script>
+</body>
+</html>

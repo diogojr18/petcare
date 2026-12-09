@@ -1,0 +1,4 @@
+/bin/
+/build/
+/database/*.db
+/libs/*.jar

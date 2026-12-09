@@ -1,0 +1,274 @@
+.register-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(217, 241, 236, .8), transparent 28%),
+    #f4f8f8;
+}
+
+.register-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 27px 32px;
+}
+
+.register-brand {
+  display: inline-flex;
+  align-items: center;
+  color: #102f38;
+  font: 800 24px Manrope, sans-serif;
+  letter-spacing: -.8px;
+  text-decoration: none;
+}
+
+.register-brand > span:last-child { color: #147d72; }
+.register-brand .brand-mark { margin-right: 9px; }
+
+.register-back {
+  color: #147d72;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.register-back:hover { color: #0b5d58; }
+
+.register-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(450px, 1fr);
+  gap: clamp(35px, 7vw, 100px);
+  align-items: center;
+  max-width: 1060px;
+  min-height: calc(100vh - 92px);
+  margin: 0 auto;
+  padding: 35px 32px 70px;
+}
+
+.register-intro { position: relative; padding-bottom: 28px; }
+.register-intro h1 {
+  max-width: 450px;
+  margin: 0;
+  font: 800 clamp(36px, 4vw, 52px)/1.12 Manrope, sans-serif;
+  letter-spacing: -2px;
+}
+
+.register-intro > p:not(.eyebrow) {
+  max-width: 390px;
+  margin: 18px 0 0;
+  color: #71838a;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.register-benefits {
+  display: grid;
+  gap: 14px;
+  margin-top: 30px;
+  color: #355b53;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.register-benefits i {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #d9f1ec;
+  color: #147d72;
+  font-size: 12px;
+  font-style: normal;
+}
+
+.register-paw {
+  position: absolute;
+  right: 12px;
+  bottom: -24px;
+  color: rgba(20, 125, 114, .08);
+  font-size: 130px;
+  line-height: 1;
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+.register-card {
+  position: relative;
+  padding: 36px;
+  border: 1px solid #e4ecec;
+  border-radius: 22px;
+  background: rgba(255,255,255,.96);
+  box-shadow: 0 24px 70px rgba(20,55,62,.1);
+}
+
+.register-card-heading { margin-bottom: 25px; }
+.register-card-heading .eyebrow { margin-bottom: 8px; }
+.register-card-heading h2 {
+  margin: 0;
+  font: 800 27px Manrope, sans-serif;
+}
+
+.register-card-heading > p:last-child {
+  margin: 7px 0 0;
+  color: #71838a;
+  font-size: 13px;
+}
+
+.register-field {
+  display: block;
+  min-width: 0;
+  color: #41565a;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.register-field > span {
+  color: #93a2a3;
+  font-weight: 500;
+}
+
+.register-field input {
+  display: block;
+  width: 100%;
+  height: 43px;
+  margin-top: 7px;
+  padding: 0 12px;
+  border: 1px solid #dfe8e8;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #142a32;
+  font: 400 12px "DM Sans", sans-serif;
+  transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+.register-field input:focus {
+  border-color: #69a99b;
+  box-shadow: 0 0 0 3px rgba(20,125,114,.1);
+}
+
+.register-field input::placeholder { color: #a4b0b0; }
+.register-fields-row { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; margin: 16px 0; }
+.register-field + .register-field { margin-top: 16px; }
+
+.register-notice {
+  margin: 19px 0 0;
+  color: #879697;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.register-message {
+  min-height: 17px;
+  margin: 10px 0 0;
+  color: #ad514b;
+  font-size: 11px;
+}
+
+.register-message.success { color: #147d72; }
+.register-submit { width: 100%; min-height: 45px; font-size: 13px; }
+.register-submit:disabled { cursor: wait; opacity: .7; transform: none; }
+
+.register-footer {
+  margin: 20px 0 0;
+  color: #8a999b;
+  font-size: 10px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .register-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    max-width: 590px;
+    min-height: auto;
+    padding-top: 28px;
+  }
+  .register-intro { padding-bottom: 0; }
+  .register-intro h1 { font-size: 36px; }
+  .register-intro > p:not(.eyebrow) { margin-top: 12px; }
+  .register-benefits { grid-template-columns: repeat(3, 1fr); gap: 8px; font-size: 10px; }
+  .register-benefits i { margin-right: 4px; }
+  .register-paw { display: none; }
+}
+
+@media (max-width: 520px) {
+  .register-header { padding: 19px 20px; }
+  .register-layout { padding: 22px 18px 42px; }
+  .register-card { padding: 25px 20px; border-radius: 17px; }
+  .register-intro h1 { font-size: 31px; }
+  .register-benefits { grid-template-columns: 1fr; gap: 9px; }
+  .register-fields-row { grid-template-columns: 1fr; gap: 14px; }
+}
+
+.register-page {
+  background:
+    radial-gradient(circle at 8% 12%, rgba(89, 49, 157, .18), transparent 28%),
+    #0c0a1b;
+  color: #f0effa;
+}
+
+.register-brand { color: #f4f1ff; }
+.register-brand > span:last-child { color: #f4c95d; }
+.register-back { color: #72dfbf; }
+.register-back:hover { color: #a4f3d9; }
+.register-intro h1, .register-card-heading h2 { color: #f0effa; }
+.register-intro > p:not(.eyebrow) { color: #aaa5bf; }
+.register-benefits { color: #d0ccdf; }
+.register-benefits i { background: #17352f; color: #6de0bd; }
+.register-paw { color: rgba(182, 139, 255, .1); }
+.register-card {
+  background: #151229;
+  border-color: #2a2542;
+  box-shadow: 0 24px 70px rgba(0,0,0,.32);
+}
+.register-card-heading > p:last-child { color: #a09bb8; }
+.register-field { color: #c3bdd5; }
+.register-field > span { color: #918ba8; }
+.register-field input {
+  border-color: #342d4d;
+  background: #100e22;
+  color: #f0effa;
+}
+.register-field input:focus {
+  border-color: #55d6b3;
+  box-shadow: 0 0 0 3px rgba(85,214,179,.12);
+}
+.register-field input::placeholder { color: #79738f; }
+.register-notice, .register-footer { color: #9690ad; }
+.register-message { color: #f09a91; }
+.register-message.success { color: #72dfbf; }
+
+.register-page .eyebrow,
+.register-back {
+  color: #c7a8ff;
+}
+.register-benefits i {
+  background: #2b2049;
+  color: #d1b8ff;
+}
+.register-field input:focus {
+  border-color: #b68bff;
+  box-shadow: 0 0 0 3px rgba(182,139,255,.14);
+}
+.register-message.success {
+  color: #c7a8ff;
+}
+
+.register-footer a {
+  color: #c7a8ff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.register-footer a:hover { color: #e0d0ff; }
+
+.register-brand .app-logo {
+  width: 210px;
+  height: 88px;
+  transform: scale(1.65);
+}
