@@ -13,7 +13,10 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html {
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -230,8 +233,8 @@ h1, h2, h3 { font-family: Manrope, "DM Sans", sans-serif; }
 .care-check { margin-left: auto; color: var(--accent); font-weight: 700; }
 
 .visual-sparkle { position: absolute; color: var(--yellow); }
-.sparkle-one { top: 105px; right: -24px; font-size: 26px; }
-.sparkle-two { top: 143px; right: -45px; font-size: 16px; }
+.sparkle-one { top: 105px; right: 18px; font-size: 26px; }
+.sparkle-two { top: 143px; right: 46px; font-size: 16px; }
 
 .feature-section { padding: 92px 0 100px; background: #100d23; }
 
@@ -319,6 +322,11 @@ h1, h2, h3 { font-family: Manrope, "DM Sans", sans-serif; }
 .footer-brand img { width: 112px; }
 .site-footer p, .site-footer small { margin: 0; color: var(--muted); font-size: 11px; }
 .site-footer div { display: flex; gap: 20px; color: #aaa5c0; font-size: 11px; font-weight: 600; }
+
+@media (max-width: 1100px) {
+  .hero { gap: 44px; }
+  .hero-visual { min-height: 390px; }
+}
 
 @media (max-width: 900px) {
   .hero { gap: 42px; }
