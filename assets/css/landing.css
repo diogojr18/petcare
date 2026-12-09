@@ -42,10 +42,16 @@ a:focus-visible {
   justify-content: space-between;
 }
 
-.site-brand img, .footer-brand img {
+.site-brand .app-logo, .footer-brand .app-logo {
   display: block;
-  width: 142px;
-  height: auto;
+  width: 178px;
+  height: 76px;
+  object-fit: contain;
+  object-position: center;
+  filter: invert(1);
+  mix-blend-mode: screen;
+  clip-path: inset(0 0 28% 0);
+  transform: scale(1.65);
 }
 
 .site-nav {
@@ -200,38 +206,6 @@ h1, h2, h3 { font-family: Manrope, "DM Sans", sans-serif; }
 .visual-caption strong { margin-bottom: 4px; font-family: Manrope, sans-serif; font-size: 14px; }
 .visual-caption div span { color: rgba(255,255,255,.79); font-size: 11px; }
 
-.care-card {
-  position: absolute;
-  top: 42px;
-  left: -39px;
-  min-width: 270px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 15px 16px;
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background: var(--surface);
-  box-shadow: 0 15px 45px rgba(0, 0, 0, .32);
-}
-
-.care-card-icon {
-  width: 38px;
-  height: 38px;
-  display: grid;
-  flex: 0 0 38px;
-  place-items: center;
-  border-radius: 12px;
-  background: var(--accent-soft);
-  color: #d1b8ff;
-  font-size: 18px;
-}
-
-.care-card div { display: grid; gap: 4px; }
-.care-card small { color: #9690ad; font-size: 8px; font-weight: 700; letter-spacing: .8px; }
-.care-card strong { color: var(--ink); font-size: 11px; }
-.care-check { margin-left: auto; color: var(--accent); font-weight: 700; }
-
 .visual-sparkle { position: absolute; color: var(--yellow); }
 .sparkle-one { top: 105px; right: 18px; font-size: 26px; }
 .sparkle-two { top: 143px; right: 46px; font-size: 16px; }
@@ -319,7 +293,7 @@ h1, h2, h3 { font-family: Manrope, "DM Sans", sans-serif; }
   border-top: 1px solid var(--line);
 }
 
-.footer-brand img { width: 112px; }
+.footer-brand .app-logo { width: 112px; height: 48px; }
 .site-footer p, .site-footer small { margin: 0; color: var(--muted); font-size: 11px; }
 .site-footer div { display: flex; gap: 20px; color: #aaa5c0; font-size: 11px; font-weight: 600; }
 
@@ -331,7 +305,6 @@ h1, h2, h3 { font-family: Manrope, "DM Sans", sans-serif; }
 @media (max-width: 900px) {
   .hero { gap: 42px; }
   .hero-visual { min-height: 380px; }
-  .care-card { left: -22px; }
   .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps-section { gap: 55px; }
 }
@@ -339,7 +312,7 @@ h1, h2, h3 { font-family: Manrope, "DM Sans", sans-serif; }
 @media (max-width: 680px) {
   .site-header, .section-wrap, .site-footer { width: min(100% - 36px, 520px); }
   .site-header { height: 74px; }
-  .site-brand img { width: 120px; }
+  .site-brand .app-logo { width: 148px; height: 62px; }
   .site-nav { gap: 14px; font-size: 11px; }
   .site-nav > a:first-child, .site-nav > a:nth-child(2) { display: none; }
   .site-nav .button-small { min-height: 39px; padding: 0 12px; }
@@ -348,7 +321,6 @@ h1, h2, h3 { font-family: Manrope, "DM Sans", sans-serif; }
   .hero-description { font-size: 14px; }
   .hero-visual { min-height: 340px; margin: 0 5px 0 16px; }
   .hero-photo, .visual-shade { border-radius: 25px; }
-  .care-card { top: 23px; left: -15px; min-width: 245px; padding: 12px; }
   .visual-caption { right: 18px; bottom: 19px; left: 18px; }
   .feature-section { padding: 72px 0; }
   .section-heading { margin-bottom: 32px; text-align: left; }
@@ -366,7 +338,7 @@ h1, h2, h3 { font-family: Manrope, "DM Sans", sans-serif; }
 
 @media (max-width: 390px) {
   .site-header, .section-wrap, .site-footer { width: calc(100% - 28px); }
-  .site-brand img { width: 105px; }
+  .site-brand .app-logo { width: 128px; height: 54px; }
   .site-nav { gap: 10px; font-size: 10px; }
   .site-nav .button-small { padding: 0 9px; }
   .hero h1 { font-size: 39px; }
@@ -376,7 +348,6 @@ h1, h2, h3 { font-family: Manrope, "DM Sans", sans-serif; }
   .feature-card { min-height: 0; }
   .feature-icon { margin-bottom: 15px; }
   .hero-visual { min-height: 290px; }
-  .care-card { min-width: 0; max-width: calc(100% - 8px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
