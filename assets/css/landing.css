@@ -50,7 +50,7 @@ a:focus-visible {
   object-position: center;
   filter: invert(1);
   mix-blend-mode: screen;
-  clip-path: inset(0 0 28% 0);
+  clip-path: inset(0 0 42% 0);
   transform: scale(1.65);
 }
 
