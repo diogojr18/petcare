@@ -44,7 +44,7 @@ loginForm.addEventListener('submit', async event => {
 
     localStorage.setItem('petcare-user-name', result.name);
     localStorage.setItem('petcare-role', result.role === 'administrador' ? 'administrator' : 'tutor');
-    window.location.href = 'index.html';
+    window.location.href = 'dashboard.html';
   } catch (error) {
     loginMessage.textContent = error instanceof TypeError
       ? 'Não foi possível contactar o servidor PetCare. Confirme que está iniciado.'
